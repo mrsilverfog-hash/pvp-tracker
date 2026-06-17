@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "cobblemoninspector",
+  "version": "${version}",
+  "name": "Cobblemon Inspector",
+  "description": "Shows opponent Pokemon moves and EV spread during PvP battles.",
+  "authors": ["YourName"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.cobblemoninspector.client.CobblemonInspectorClient"]
+  },
+  "mixins": ["cobblemoninspector.mixins.json"],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cobblemon": "*"
+  }
+}
